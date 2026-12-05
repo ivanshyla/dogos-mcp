@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "pl.cleanwhale/dogos",
+  "description": "Public MCP server for finding 1,627+ dog groomers, 24h vets, dog hotels, petsitters, trainers, pet shops, dog parks and dog-friendly cafes across 20 Polish cities.",
+  "repository": {
+    "url": "https://github.com/ivanshyla/dogos-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cleanwhale.pl/dogos/api/mcp"
+    }
+  ]
+}
